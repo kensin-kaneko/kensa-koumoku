@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>検査項目のご説明 | 人間ドック・健診ガイド</title>
+    <style>
+        /* レイアウト維持とスクロール問題の解消 */
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            /* 内部のスクロールバーを消し、外側に任せる */
+            overflow: hidden !important; 
+            height: auto !important;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        header {
+            background-color: #007079;
+            color: #ffffff;
+            padding: 20px 10px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            /* 高さを自動で広げる */
+            display: block;
+            overflow: visible !important;
+        }
+
+        .intro {
+            padding: 15px;
+            font-size: 0.85rem;
+            background-color: #fff9f0;
+            border-bottom: 1px solid #ffe0b2;
+        }
+
+        .section-header {
+            background-color: #eef7f8;
+            padding: 10px 15px;
+            font-weight: bold;
+            color: #007079;
+            border-left: 5px solid #007079;
+            border-bottom: 1px solid #dddddd;
+            margin-top: 10px;
+        }
+
+        details {
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        summary {
+            padding: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '＋';
+            position: absolute;
+            right: 15px;
+            color: #999;
+        }
+
+        details[open] summary::after {
+            content: '－';
+        }
+
+        .content {
+            padding: 0 15px 15px 15px;
+            font-size: 0.9rem;
+            color: #444;
+            background-color: #fafafa;
+        }
+
+        .sub-item {
+            margin-top: 10px;
+            padding-left: 10px;
+            border-left: 2px solid #ddd;
+        }
+
+        .sub-title {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 2px;
+            color: #333;
+        }
+
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+            margin: 10px 0;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.75rem;
+            min-width: 400px;
+        }
+
+        .data-table th, .data-table td {
+            border: 1px solid #ccc;
+            padding: 6px;
+            text-align: left;
+        }
+
+        .data-table th {
+            background-color: #f0f0f0;
+        }
+
+        .reference-note {
+            display: block;
+            background-color: #fff3e0;
+            color: #e65100;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+            text-decoration: none;
+            border: 1px solid #ffe0b2;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #f0f0f0;
+            padding: 30px 15px;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>健康診断 検査項目解説</h1>
+</header>
+
+<div class="container" id="content-wrapper">
+    <div class="intro">
+        本資料は、健康診断の各検査項目の目的と意義を解説したものです。お手元の検査結果と照らし合わせてご活用ください。
+    </div>
+
+    <div class="section-header">身体計測・血圧</div>
+    <div class="item-group">
+        <details open>
+            <summary>身長・体重・BMI・肥満度</summary>
+            <div class="content">
+                BMI＝体重(kg)÷(身長m)²で算出します。BMI22となる体重が理想的です。
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <tr><th>区分</th><td>低体重</td><td>普通体重</td><td>肥満1度</td><td>肥満2度</td><td>肥満3度</td><td>肥満4度</td></tr>
+                        <tr><th>基準</th><td>18.5未満</td><td>18.5〜25未</td><td>25〜30未満</td><td>30〜35未満</td><td>35〜40未満</td><td>40以上</td></tr>
+                    </table>
+                </div>
+            </div>
+        </details>
+        <details>
+            <summary>腹囲</summary>
+            <div class="content">
+                内臓脂肪の蓄積状態を調べます。
+                <a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko1" class="reference-note">男性85cm以上、女性90cm以上の方は「参考1」メタボリックシンドローム判定基準をご覧ください。</a>
+            </div>
+        </details>
+        <details>
+            <summary>体組成計</summary>
+            <div class="content">
+                体重のほか、BMI・体脂肪率・内臓脂肪レベル・筋肉量・基礎代謝量など体の詳しい組成状況がわかります。
+            </div>
+        </details>
+        <details>
+            <summary>血圧</summary>
+            <div class="content">
+                140/90mmHg以上が高血圧、120/80mmHg未満が正常血圧です。血圧が高くなるほど脳卒中や腎臓病・心臓病のリスクが上がります。
+                <a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko2" class="reference-note">「参考2」正しい血圧の測定と血圧タイプ</a>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">視聴覚・眼科</div>
+    <div class="item-group">
+        <details>
+            <summary>聴力検査</summary>
+            <div class="content">
+                正常なら30dB(デシベル)以下が聞き取れますが、加齢や騒音性難聴では、高い音域の4000Hz(ヘルツ)が聞き取りづらくなります。
+            </div>
+        </details>
+        <details>
+            <summary>眼科検査（眼圧・眼底）</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">眼圧</span>緑内障の指標ですが、正常眼圧に緑内障もあります。</div>
+                <div class="sub-item"><span class="sub-title">眼底</span>目の奥にある網膜、視神経、血管の状態を観察します。目の病気のほか高血圧、動脈硬化、糖尿病による病変がないかを調べます。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">肺機能検査</div>
+    <div class="item-group">
+        <details>
+            <summary>肺機能検査項目</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">%肺活量</span>実際の肺活量の予測肺活量に対する割合。</div>
+                <div class="sub-item"><span class="sub-title">1秒率</span>努力性肺活量に対する、最初の1秒間に吐き出すことができる量の割合。</div>
+                <div class="sub-item"><span class="sub-title">%1秒量</span>実際の1秒量の予測に対する割合。</div>
+                <a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko3" class="reference-note">「参考3」 判定の解説はこちらをご覧ください。</a>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">血液学</div>
+    <div class="item-group">
+        <details>
+            <summary>血液学検査（血球・鉄・網状赤血球）</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">白血球数</span>細菌などから体を守ります。細菌感染症や喫煙で増え、肝硬変や薬の影響で減ります。</div>
+                <div class="sub-item"><span class="sub-title">赤血球・ヘモグロビン・ヘマトクリット</span>貧血の有無や程度を調べます。酸素を運ぶ役割をしています。</div>
+                <div class="sub-item"><span class="sub-title">MCV・MCH・MCHC</span>貧血のタイプを調べるための指標です。</div>
+                <div class="sub-item"><span class="sub-title">網状赤血球</span>赤血球が成熟する一歩手前の若い赤血球です。骨髄での赤血球産生能力を調べます。</div>
+                <div class="sub-item"><span class="sub-title">血小板数</span>出血したときに止血する働きがあります。</div>
+                <div class="sub-item"><span class="sub-title">血清鉄・フェリチン</span>鉄分不足や貯蔵鉄の量を調べ、鉄欠乏性貧血等の指標とします。</div>
+                <a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko4" class="reference-note">「参考4」 貧血の種類の詳細</a>
+            </div>
+        </details>
+        <details>
+            <summary>白血球分類</summary>
+            <div class="content">
+                白血球の内訳を調べ、感染症や炎症、アレルギーの状態を詳しく分析します。
+                <div class="sub-item"><span class="sub-title">好中球</span>細菌感染症などで増加します。</div>
+                <div class="sub-item"><span class="sub-title">リンパ球</span>ウイルス感染症で増加したり、免疫機能に関わります。</div>
+                <div class="sub-item"><span class="sub-title">単球</span>感染症の回復期や、特定の慢性炎症などで増加します。</div>
+                <div class="sub-item"><span class="sub-title">好酸球</span>アレルギー疾患や寄生虫感染などで増加します。</div>
+                <div class="sub-item"><span class="sub-title">好塩基球</span>慢性骨髄性白血病やアレルギー反応に関連して変動することがあります。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">血液型</div>
+    <div class="item-group">
+        <details>
+            <summary>血液型検査</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">血液型（ABO/Rh）</span>A・B・AB・O型の判定および、D抗原の有無によるRh陽性・陰性の判定を行います。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">炎症</div>
+    <div class="item-group">
+        <details>
+            <summary>炎症（CRP）</summary>
+            <div class="content">
+                身体に炎症があると血液中で増加するたんぱく質です。細菌・ウイルス感染、炎症、がんがないかを調べます。
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">脂質</div>
+    <div class="item-group">
+        <details>
+            <summary>脂質検査</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">総コレステロール</span>動脈硬化、糖尿病、腎・肝・甲状腺疾患と関連します。</div>
+                <div class="sub-item"><span class="sub-title">HDLコレステロール（善玉）</span>血管に沈着した悪玉コレステロールを取り除きます。</div>
+                <div class="sub-item"><span class="sub-title">LDLコレステロール（悪玉）</span>多すぎると血管壁に蓄積し、動脈硬化の原因となります。</div>
+                <div class="sub-item"><span class="sub-title">中性脂肪</span>糖質が脂肪に変化したもの。炭水化物、アルコール、肥満で増加します。</div>
+                <div class="sub-item"><span class="sub-title">non-HDLコレステロール</span>総コレステロールからHDLを引いた値。動脈硬化リスクの指標です。</div>
+                <a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko5" class="reference-note">「参考5」脂質の管理目標値</a>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">糖代謝</div>
+    <div class="item-group">
+        <details>
+            <summary>糖代謝検査</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">血糖</span>血液中のブドウ糖濃度。糖尿病の診断指標です。</div>
+                <div class="sub-item"><span class="sub-title">HbA1c</span>過去1か月間の血糖の平均的な指標です。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">肝機能・胆道・蛋白</div>
+    <div class="item-group">
+        <details>
+            <summary>肝機能・胆道酵素</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">AST(GOT)・ALT(GPT)・LDH</span>肝細胞の状態を判定。ASTとLDHは肝臓以外の原因でも変化します。ALTは肝臓に多く存在します。</div>
+                <div class="sub-item"><span class="sub-title">γ-GTP</span>肝臓で作られる酵素で、アルコールや薬とも関係します。</div>
+                <div class="sub-item"><span class="sub-title">ALP</span>肝・胆道疾患、特に胆汁流出障害の有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">総ビリルビン</span>黄疸の指標です。肝炎、胆管閉塞、胆石などで上昇します。</div>
+                <div class="sub-item"><span class="sub-title">ZTT</span>肝臓の病気の進行度をみるのに役立ちます。上昇しているからといって必ずしも肝疾患とは判定できないので、他の検査と組み合わせて判断します。</div>
+            </div>
+        </details>
+        <details>
+            <summary>蛋白・アルブミン</summary>
+            <div class="content">
+                栄養状態や肝臓・腎臓の状態で変化します。アルブミンは肝臓で合成される最も多い蛋白です。
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">腎・膵・尿・便</div>
+    <div class="item-group">
+        <details>
+            <summary>尿酸・腎機能・膵臓</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">尿酸</span>高値は痛風発作や尿管結石の原因となります。肥満、アルコール多飲、腎機能の低下、プリン体の過剰摂取などにより増加します。</div>
+                <div class="sub-item"><span class="sub-title">尿素窒素・クレアチニン・eGFR</span>腎機能（糸球体機能）の指標です。腎機能（糸球体機能）が悪くなると、尿素窒素とクレアチニンは高くなり、eGFRは低くなります。</div>
+                <div class="sub-item"><span class="sub-title">アミラーゼ</span>膵臓の異常で上昇しますが、飲酒や肥満、唾液腺炎でも変動します。</div>
+            </div>
+        </details>
+        <details>
+            <summary>尿検査</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">尿蛋白</span>腎臓の障害により増加します。</div>
+                <div class="sub-item"><span class="sub-title">尿潜血</span>炎症、結石、腫瘍などで陽性となります。女性は病気がなくても陽性になることがあります。</div>
+                <div class="sub-item"><span class="sub-title">尿糖</span>血糖が高いと陽性になります。腎性糖尿では、血糖が高くなくても陽性になります。</div>
+                <div class="sub-item"><span class="sub-title">尿沈渣</span>尿の沈殿物を顕微鏡で観察し、炎症などを調べます。</div>
+            </div>
+        </details>
+        <details>
+            <summary>便検査（便潜血）</summary>
+            <div class="content">
+                消化管からの出血を調べます。一度でも陽性(+)が出た場合は大腸内視鏡検査が必要です。
+                <a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko8" class="reference-note">「参考6」 便潜血陽性と大腸検査</a>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">画像診断・循環器</div>
+    <div class="item-group">
+        <details>
+            <summary>胸部X線・心機能</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">胸部X線</span>肺の病気や心臓の大きさなどを調べます。</div>
+                <div class="sub-item"><span class="sub-title">心電図</span>不整脈や心疾患の有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">心拍数</span>心臓が拍動して血液を送り出す回数を一分間測定したものです。</div>
+            </div>
+        </details>
+        <details>
+            <summary>超音波・内視鏡</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">胃部内視鏡</span>食道、胃、十二指腸の疾患の早期発見に有用です。</div>
+                <div class="sub-item"><span class="sub-title">腹部超音波</span>肝臓、胆のう、脾臓、腎臓、膵臓、腹部大動脈の異常を調べます。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">腫瘍マーカー</div>
+    <div class="item-group">
+        <details>
+            <summary>消化器・一般腫瘍マーカー</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">CEA</span>大腸がんなどの消化器がんのほか、肺・卵巣・乳がん腫瘍でも上昇します。</div>
+                <div class="sub-item"><span class="sub-title">CA19-9</span>膵臓がん、胆道がん、胃・大腸がんなどの主に消化器のがんで高値になります。</div>
+            </div>
+        </details>
+        <details>
+            <summary>女性向け腫瘍マーカー</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">CA15-3</span>乳がんに対する特異性が比較的高い指標です。</div>
+                <div class="sub-item"><span class="sub-title">CA125</span>卵巣がんの診断補助に有用です。子宮内膜症、月経、肝硬変などの影響でも高値になることがあります。</div>
+                <div class="sub-item"><span class="sub-title">HE-4</span>卵巣がんの診断補助に有用です。CA125と組み合わせることで、上皮性卵巣悪性腫瘍の診断精度があがる可能性もあります。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">乳房検査</div>
+    <div class="item-group">
+        <details>
+            <summary>マンモグラフィ・乳房超音波</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">マンモグラフィ</span>石灰化を伴う乳がんの発見に優れており、乳がんの早期発見に役立ちます。</div>
+                <div class="sub-item"><span class="sub-title">乳房超音波</span>触診ではわかりにくい小さなしこり（腫瘤）の発見に役立ちます。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">婦人科</div>
+    <div class="item-group">
+        <details>
+            <summary>子宮検査・更年期ホルモン</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">子宮頸がん検査（細胞診）</span>子宮の入り口にできるがんを調べる検査です。がんや前がん病変の有無を確認します。結果はベセスダ分類に従って分類されます。<a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko9" class="reference-note">「参考8」子宮頸がん細胞診判定基準（ベセスダ分類）</a></div>
+                <div class="sub-item"><span class="sub-title">経膣超音波</span>子宮や卵巣の状態を調べる検査です。</div>
+                <div class="sub-item"><span class="sub-title">子宮体がん検査</span>子宮の奥（子宮内膜）にできるがんを調べる検査です。子宮内に採取器具を挿入するため、子宮頸がん検査よりも痛みを感じやすい検査です。</div>
+                <div class="sub-item"><span class="sub-title">HPV（ヒトパピローマウイルス）</span>子宮頸がんの原因となるウイルスの感染有無を調べます。<a href="https://sites.google.com/view/sankou-siryou/%E3%83%9B%E3%83%BC%E3%83%A0#sanko10" class="reference-note">「参考7」HPV（ヒトパピローマウイルス）検査</a></div>
+                <div class="sub-item"><span class="sub-title">更年期ホルモン（E2・FSH）</span>卵巣機能や排卵障害、更年期の状態を調べます。ホルモン治療や避妊薬、採血の時期により結果に影響がでることがあります。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">甲状腺</div>
+    <div class="item-group">
+        <details>
+            <summary>甲状腺検査</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">甲状腺ホルモン（FT4・TSH）</span>新陳代謝を促進するホルモン。バセドウ病や橋本病の早期発見に有用です。</div>
+                <div class="sub-item"><span class="sub-title">甲状腺超音波</span>甲状腺の大きさや腫瘤の有無を調べます。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">感染症</div>
+    <div class="item-group">
+        <details>
+            <summary>ブライダルチェック・感染症</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">肝炎ウイルス</span>B型肝炎・C型肝炎の感染有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">梅毒（STS・TP抗体）</span>梅毒感染の有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">風疹</span>抗体の有無を調べ、妊娠前の予防接種の検討材料にします。</div>
+                <div class="sub-item"><span class="sub-title">トキソプラズマ</span>妊娠初期の感染による胎児への影響を考慮し調べます。</div>
+                <div class="sub-item"><span class="sub-title">HIV</span>エイズ原因ウイルスの抗体の有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">HTLV-1</span>ヒトT細胞白血病ウイルスの有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">淋菌・クラミジア</span>自覚症状が出にくい性感染症の有無を調べます。</div>
+            </div>
+        </details>
+    </div>
+
+    <div class="section-header">オプション・CT・骨密度</div>
+    <div class="item-group">
+        <details>
+            <summary>CT検査・骨密度・リウマチ</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">肺がんCT</span>肺の病気や大動脈瘤の早期発見に有用です。</div>
+                <div class="sub-item"><span class="sub-title">内臓脂肪CT</span>隠れ肥満の発見に有用です。</div>
+                <div class="sub-item"><span class="sub-title">骨密度検査</span>将来的な骨折のリスクを評価します。</div>
+                <div class="sub-item"><span class="sub-title">RA（リウマチ因子）</span>関節リウマチの診断指標の一つです。</div>
+                <div class="sub-item"><span class="sub-title">喀痰細胞診</span>肺の入り口付近のがんの早期発見に有用です。</div>
+            </div>
+        </details>
+        <details>
+            <summary>胃関連・腸内フローラ</summary>
+            <div class="content">
+                <div class="sub-item"><span class="sub-title">ピロリ菌</span>胃がんや胃潰瘍の原因となる菌の有無を調べます。</div>
+                <div class="sub-item"><span class="sub-title">腸内フローラ</span>腸内細菌のバランスを調べます。</div>
+            </div>
+        </details>
+    </div>
+
+    <footer>
+        <p>かねこクリニック　女性健診センター</p>
+        <p><small>※本資料の内容は判定の目安です。正確な診断については、主治医または専門医にご相談ください。</small></p>
+    </footer>
+</div>
+
+<script>
+    function notifyHeight() {
+        // コンテンツの実際の高さを取得
+        const wrapper = document.getElementById('content-wrapper');
+        const height = wrapper.scrollHeight + 150; // 余白を考慮
+        // Googleサイト（親）へ高さを送信
+        window.parent.postMessage({ frameHeight: height }, '*');
+    }
+
+    // 読み込み時、アコーディオン開閉時、リサイズ時に実行
+    window.addEventListener('load', notifyHeight);
+    window.addEventListener('resize', notifyHeight);
+    window.addEventListener('click', () => {
+        // 開閉アニメーションを考慮して少し遅らせて実行
+        setTimeout(notifyHeight, 300);
+    });
+    // 定期監視
+    setInterval(notifyHeight, 1000);
+</script>
+
+</body>
+</html>
